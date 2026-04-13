@@ -1,0 +1,22 @@
+Funções matemáticas
+-Math.round(x) - arredonda para o número int mais próximo
+-Math.ceil(x) - arredonda para o número inteiro acima/ ex: 3,9 -> 4
+-Math.floor(x) - arredonda para o número inteiro abaixo/ ex: 3,1 -> 3
+      * X.ToFixed(x) - formatar o nosso número com 2 casas depois da vírgula 
+Formulário para números
+-type=”number” <input type=”number”>
+-step=”0,01”   0,01 0,02 0,03
+Estilização de formulários
+-:focus -> destaca o campo em que o cursor está ativo
+-design moderno -> border-radius, box-shadow, outline:none
+-organização: display:flex
+
+ATIVIDADE:
+  - Modifiquem a calculadora para um cenário de "promoção relâmpago"
+  1. Adicionar  um novo campo: "Desconto adicional (R$)
+  2. O calculo final deve ser:(preço- desconto) - valorTaxa
+  3. Regras de negócios:
+    o valor "Lucro final" deve ser arredondado para CIMA
+  4. Estilização:
+    se o lucro for menor que R$ 50,00, deve aparecer em vermelho
+    se o lucro for maior que R$ 50,00, deve aparecer em  verde

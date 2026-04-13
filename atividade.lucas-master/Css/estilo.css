@@ -1,0 +1,103 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* Fundo neutro elegante */
+body {
+    height: 100vh;
+    background: #f4f6f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Card */
+.card {
+    width: 360px;
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e0e6ed;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Título */
+.card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: #1f2937;
+    font-weight: 600;
+}
+
+/* Labels */
+label {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0 16px 0;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    background: #fff;
+    font-size: 0.95rem;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+/* Focus */
+input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.15);
+    outline: none;
+}
+
+/* Botão */
+button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background: #7700ff;
+    color: #fff;
+    font-weight: 500;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+/* Hover */
+button:hover {
+    background: #4338ca;
+}
+
+/* Resultado */
+#resultado {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* Escondido */
+.hidden {
+    display: none;
+}
+
+/* Texto */
+#resultado p {
+    font-size: 0.9rem;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+/* Lucro */
+#out-lucro {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
